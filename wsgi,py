@@ -62,7 +62,7 @@ def _ensure_streamlit() -> None:
 
 
 def app(environ, start_response):
-    """WSGI entrypoint yang diharapkan Vercel runtime."""
+    """Entrypoint WSGI untuk runtime Python Vercel."""
     _ensure_streamlit()
 
     method = environ.get("REQUEST_METHOD", "GET")
